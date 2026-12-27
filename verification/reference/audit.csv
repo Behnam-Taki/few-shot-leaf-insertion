@@ -1,0 +1,649 @@
+table,item,printed,recomputed_or_aggregated,matches_precision
+2,arxiv documents,6750,6750,1
+2,arxiv parents,11,11,1
+2,arxiv leaves,135,135,1
+2,arxiv receiving,9,9,1
+2,arxiv base,92,92,1
+2,arxiv new,43,43,1
+2,arxiv distinct,112,112,1
+2,nhtsa documents,7225,7225,1
+2,nhtsa parents,29,29,1
+2,nhtsa leaves,151,151,1
+2,nhtsa receiving,16,16,1
+2,nhtsa base,112,112,1
+2,nhtsa new,39,39,1
+2,nhtsa distinct,102,102,1
+2,osha documents,12343,12343,1
+2,osha parents,50,50,1
+2,osha leaves,277,277,1
+2,osha receiving,21,21,1
+2,osha base,204,204,1
+2,osha new,73,73,1
+2,osha distinct,194,194,1
+2,cap documents,8176,8176,1
+2,cap parents,19,19,1
+2,cap leaves,170,170,1
+2,cap receiving,19,19,1
+2,cap base,114,114,1
+2,cap new,56,56,1
+2,cap distinct,145,145,1
+3,arxiv rank-full difference,+7.73,7.734448089393666,1
+3,arxiv rank-full low,+6.64,6.640316009477919,1
+3,arxiv rank-full high,+8.05,8.046855773038642,1
+3,nhtsa rank-full difference,+7.62,7.617005354144199,1
+3,nhtsa rank-full low,+6.60,6.601715784422207,1
+3,nhtsa rank-full high,+8.10,8.103189370802472,1
+3,arxiv rank-proto difference,+0.79,0.7942587727328073,1
+3,arxiv rank-proto low,+0.50,0.49921638413323105,1
+3,arxiv rank-proto high,+1.02,1.024505263307562,1
+3,nhtsa rank-proto difference,+0.45,0.4509074184920762,1
+3,nhtsa rank-proto low,+0.18,0.17519217637869025,1
+3,nhtsa rank-proto high,+0.71,0.7079871738830329,1
+3,osha H1 difference,+0.59,0.5947325254653064,1
+3,osha H1 low,+0.41,0.4121782887724979,1
+3,osha H1 high,+0.72,0.7206287935409994,1
+3,cap H1 difference,+0.29,0.29109034158745584,1
+3,cap H1 low,+0.12,0.12077345987181275,1
+3,cap H1 high,+0.46,0.45859697131173965,1
+3,osha H2 difference,+0.65,0.650053294717449,1
+3,osha H2 low,+0.46,0.4558569569089642,1
+3,osha H2 high,+0.79,0.7888482964347951,1
+3,cap H2 difference,+0.22,0.22355719756106956,1
+3,cap H2 low,+0.05,0.04933389338455634,1
+3,cap H2 high,+0.39,0.3935484869276382,1
+3,osha H3 difference,+0.19,0.1926888005840799,1
+3,osha H3 low,+0.07,0.06841508224752335,1
+3,osha H3 high,+0.30,0.3034594613511967,1
+3,cap H3 difference,+0.05,0.04642336952442996,1
+3,cap H3 low,-0.09,-0.0927524966427258,1
+3,cap H3 high,+0.18,0.17970310598611808,1
+3,arxiv rank-full wins,5,5.0,1
+3,nhtsa rank-full wins,5,5.0,1
+3,arxiv rank-proto wins,5,5.0,1
+3,nhtsa rank-proto wins,5,5.0,1
+3,osha H1 wins,5,5.0,1
+3,cap H1 wins,4,4.0,1
+3,osha H2 wins,5,5.0,1
+3,cap H2 wins,3,3.0,1
+3,osha H3 wins,4,4.0,1
+3,cap H3 wins,4,4.0,1
+4,arxiv K1 proto new,22.44,22.442037600765065,1
+4,arxiv K1 proto base,47.46,47.46484834705887,1
+4,arxiv K1 proto balanced,34.95,34.95344297391197,1
+4,arxiv K1 proto H,56.52,56.518272425249165,1
+4,arxiv K1 proto Acc,27.21,27.209302325581397,1
+4,arxiv K1 proto base_to_new,26.84,26.8416149068323,1
+4,arxiv K1 proto new_to_base,47.88,47.883720930232556,1
+4,arxiv K1 rank_own new,23.24,23.236296378323015,1
+4,arxiv K1 rank_own base,47.46,47.46484834705887,1
+4,arxiv K1 rank_own balanced,35.35,35.35057236269094,1
+4,arxiv K1 rank_own H,57.48,57.47508305647841,1
+4,arxiv K1 rank_own Acc,27.74,27.740863787375417,1
+4,arxiv K1 rank_own base_to_new,26.84,26.8416149068323,1
+4,arxiv K1 rank_own new_to_base,47.88,47.883720930232556,1
+4,arxiv K1 routing_only new,14.53,14.53439624578931,1
+4,arxiv K1 routing_only base,48.25,48.246794664412505,1
+4,arxiv K1 routing_only balanced,31.39,31.390595455100907,1
+4,arxiv K1 routing_only H,56.52,56.518272425249165,1
+4,arxiv K1 routing_only Acc,17.68,17.6843853820598,1
+4,arxiv K1 routing_only base_to_new,23.08,23.077639751552795,1
+4,arxiv K1 routing_only new_to_base,59.92,59.91694352159468,1
+4,arxiv K1 full new,15.50,15.501848226083881,1
+4,arxiv K1 full base,48.25,48.246794664412505,1
+4,arxiv K1 full balanced,31.87,31.87432144524819,1
+4,arxiv K1 full H,57.48,57.47508305647841,1
+4,arxiv K1 full Acc,18.28,18.27906976744186,1
+4,arxiv K1 full base_to_new,23.08,23.077639751552795,1
+4,arxiv K1 full new_to_base,59.92,59.91694352159468,1
+4,nhtsa K1 proto new,24.70,24.698668650247605,1
+4,nhtsa K1 proto base,51.94,51.93982561897896,1
+4,nhtsa K1 proto balanced,38.32,38.31924713461328,1
+4,nhtsa K1 proto H,64.96,64.95970695970696,1
+4,nhtsa K1 proto Acc,30.05,30.04761904761905,1
+4,nhtsa K1 proto base_to_new,24.20,24.196428571428573,1
+4,nhtsa K1 proto new_to_base,44.20,44.2014652014652,1
+4,nhtsa K1 rank_own new,25.15,25.14957605097484,1
+4,nhtsa K1 rank_own base,51.94,51.93982561897896,1
+4,nhtsa K1 rank_own balanced,38.54,38.5447008349769,1
+4,nhtsa K1 rank_own H,65.89,65.8901098901099,1
+4,nhtsa K1 rank_own Acc,30.39,30.39194139194139,1
+4,nhtsa K1 rank_own base_to_new,24.20,24.196428571428573,1
+4,nhtsa K1 rank_own new_to_base,44.20,44.2014652014652,1
+4,nhtsa K1 routing_only new,16.88,16.87582083048076,1
+4,nhtsa K1 routing_only base,53.64,53.63693932799482,1
+4,nhtsa K1 routing_only balanced,35.26,35.256380079237786,1
+4,nhtsa K1 routing_only H,64.96,64.95970695970696,1
+4,nhtsa K1 routing_only Acc,18.74,18.74358974358974,1
+4,nhtsa K1 routing_only base_to_new,17.44,17.43877551020408,1
+4,nhtsa K1 routing_only new_to_base,60.71,60.710622710622715,1
+4,nhtsa K1 full new,17.53,17.532570642830553,1
+4,nhtsa K1 full base,53.64,53.63693932799482,1
+4,nhtsa K1 full balanced,35.58,35.58475498541269,1
+4,nhtsa K1 full H,65.89,65.8901098901099,1
+4,nhtsa K1 full Acc,19.02,19.021978021978022,1
+4,nhtsa K1 full base_to_new,17.44,17.43877551020408,1
+4,nhtsa K1 full new_to_base,60.71,60.710622710622715,1
+4,osha K1 proto new,18.89,18.89468127730575,1
+4,osha K1 proto base,60.02,60.0206958748849,1
+4,osha K1 proto balanced,39.46,39.45768857609532,1
+4,osha K1 proto H,63.71,63.706457925636,1
+4,osha K1 proto Acc,22.57,22.571428571428573,1
+4,osha K1 proto base_to_new,18.88,18.880252100840334,1
+4,osha K1 proto new_to_base,48.73,48.726027397260275,1
+4,osha K1 rank_own new,19.54,19.544734575019437,1
+4,osha K1 rank_own base,60.02,60.0206958748849,1
+4,osha K1 rank_own balanced,39.78,39.78271522495216,1
+4,osha K1 rank_own H,65.35,65.35029354207435,1
+4,osha K1 rank_own Acc,23.10,23.095890410958905,1
+4,osha K1 rank_own base_to_new,18.88,18.880252100840334,1
+4,osha K1 rank_own new_to_base,48.73,48.726027397260275,1
+4,osha K1 routing_only new,13.61,13.61310831904616,1
+4,osha K1 routing_only base,61.48,61.482275184839416,1
+4,osha K1 routing_only balanced,37.55,37.547691751942786,1
+4,osha K1 routing_only H,63.71,63.706457925636,1
+4,osha K1 routing_only Acc,15.72,15.720156555772993,1
+4,osha K1 routing_only base_to_new,15.74,15.738795518207283,1
+4,osha K1 routing_only new_to_base,57.05,57.05088062622309,1
+4,osha K1 full new,14.48,14.477590484211499,1
+4,osha K1 full base,61.48,61.482275184839416,1
+4,osha K1 full balanced,37.98,37.97993283452546,1
+4,osha K1 full H,65.35,65.35029354207435,1
+4,osha K1 full Acc,16.28,16.27984344422701,1
+4,osha K1 full base_to_new,15.74,15.738795518207283,1
+4,osha K1 full new_to_base,57.05,57.05088062622309,1
+4,cap K1 proto new,27.07,27.071387163091543,1
+4,cap K1 proto base,59.35,59.353756937177536,1
+4,cap K1 proto balanced,43.21,43.21257205013455,1
+4,cap K1 proto H,69.09,69.09183673469389,1
+4,cap K1 proto Acc,29.13,29.130102040816325,1
+4,cap K1 proto base_to_new,19.39,19.3922305764411,1
+4,cap K1 proto new_to_base,45.85,45.8469387755102,1
+4,cap K1 rank_own new,27.29,27.294944348877422,1
+4,cap K1 rank_own base,59.35,59.353756937177536,1
+4,cap K1 rank_own balanced,43.32,43.324350643027486,1
+4,cap K1 rank_own H,69.58,69.58163265306122,1
+4,cap K1 rank_own Acc,29.21,29.211734693877553,1
+4,cap K1 rank_own base_to_new,19.39,19.3922305764411,1
+4,cap K1 rank_own new_to_base,45.85,45.8469387755102,1
+4,cap K1 routing_only new,19.98,19.9847120171017,1
+4,cap K1 routing_only base,59.25,59.24998696129834,1
+4,cap K1 routing_only balanced,39.62,39.61734948920002,1
+4,cap K1 routing_only H,69.09,69.09183673469389,1
+4,cap K1 routing_only Acc,20.93,20.933673469387756,1
+4,cap K1 routing_only base_to_new,17.91,17.907268170426068,1
+4,cap K1 routing_only new_to_base,56.06,56.05612244897959,1
+4,cap K1 full new,20.45,20.4512739829867,1
+4,cap K1 full base,59.25,59.24998696129834,1
+4,cap K1 full balanced,39.85,39.85063047214252,1
+4,cap K1 full H,69.58,69.58163265306122,1
+4,cap K1 full Acc,21.09,21.089285714285715,1
+4,cap K1 full base_to_new,17.91,17.907268170426068,1
+4,cap K1 full new_to_base,56.06,56.05612244897959,1
+S44,arxiv K5 proto new,33.09,33.08588022719932,1
+S44,arxiv K5 proto base,45.76,45.76053976842694,1
+S44,arxiv K5 proto balanced,39.42,39.423209997813125,1
+S44,arxiv K5 proto H,74.91,74.91472868217055,1
+S44,arxiv K5 proto Acc,40.28,40.27906976744186,1
+S44,arxiv K5 proto base_to_new,29.14,29.144927536231883,1
+S44,arxiv K5 proto new_to_base,41.81,41.8062015503876,1
+S44,arxiv K5 rank_own new,33.42,33.42307307900087,1
+S44,arxiv K5 rank_own base,45.76,45.76053976842694,1
+S44,arxiv K5 rank_own balanced,39.59,39.591806423713905,1
+S44,arxiv K5 rank_own H,75.38,75.37984496124031,1
+S44,arxiv K5 rank_own Acc,40.50,40.50387596899225,1
+S44,arxiv K5 rank_own base_to_new,29.14,29.144927536231883,1
+S44,arxiv K5 rank_own new_to_base,41.81,41.8062015503876,1
+S44,arxiv K5 routing_only new,27.62,27.615298341531687,1
+S44,arxiv K5 routing_only base,46.34,46.34231944012449,1
+S44,arxiv K5 routing_only balanced,36.98,36.97880889082809,1
+S44,arxiv K5 routing_only H,74.91,74.91472868217055,1
+S44,arxiv K5 routing_only Acc,33.75,33.751937984496124,1
+S44,arxiv K5 routing_only base_to_new,28.93,28.92753623188406,1
+S44,arxiv K5 routing_only new_to_base,48.10,48.10077519379845,1
+S44,arxiv K5 full new,28.28,28.278788836813487,1
+S44,arxiv K5 full base,46.34,46.34231944012449,1
+S44,arxiv K5 full balanced,37.31,37.310554138468994,1
+S44,arxiv K5 full H,75.38,75.37984496124031,1
+S44,arxiv K5 full Acc,34.11,34.10852713178295,1
+S44,arxiv K5 full base_to_new,28.93,28.92753623188406,1
+S44,arxiv K5 full new_to_base,48.10,48.10077519379845,1
+S44,nhtsa K5 proto new,36.90,36.90359328311724,1
+S44,nhtsa K5 proto base,49.07,49.06997789428821,1
+S44,nhtsa K5 proto balanced,42.99,42.986785588702716,1
+S44,nhtsa K5 proto H,78.29,78.2905982905983,1
+S44,nhtsa K5 proto Acc,44.85,44.84615384615385,1
+S44,nhtsa K5 proto base_to_new,26.13,26.12797619047619,1
+S44,nhtsa K5 proto new_to_base,37.53,37.52991452991453,1
+S44,nhtsa K5 rank_own new,36.82,36.81842438024983,1
+S44,nhtsa K5 rank_own base,49.07,49.06997789428821,1
+S44,nhtsa K5 rank_own balanced,42.94,42.94420113726902,1
+S44,nhtsa K5 rank_own H,78.39,78.39316239316238,1
+S44,nhtsa K5 rank_own Acc,44.83,44.82905982905983,1
+S44,nhtsa K5 rank_own base_to_new,26.13,26.12797619047619,1
+S44,nhtsa K5 rank_own new_to_base,37.53,37.52991452991453,1
+S44,nhtsa K5 routing_only new,30.39,30.3924611879458,1
+S44,nhtsa K5 routing_only base,51.46,51.45508249240756,1
+S44,nhtsa K5 routing_only balanced,40.92,40.92377184017668,1
+S44,nhtsa K5 routing_only H,78.29,78.2905982905983,1
+S44,nhtsa K5 routing_only Acc,35.40,35.4017094017094,1
+S44,nhtsa K5 routing_only base_to_new,22.69,22.69047619047619,1
+S44,nhtsa K5 routing_only new_to_base,47.09,47.0940170940171,1
+S44,nhtsa K5 full new,30.44,30.44416769076499,1
+S44,nhtsa K5 full base,51.46,51.45508249240756,1
+S44,nhtsa K5 full balanced,40.95,40.94962509158628,1
+S44,nhtsa K5 full H,78.39,78.39316239316238,1
+S44,nhtsa K5 full Acc,35.38,35.376068376068375,1
+S44,nhtsa K5 full base_to_new,22.69,22.69047619047619,1
+S44,nhtsa K5 full new_to_base,47.09,47.0940170940171,1
+S44,osha K5 proto new,30.26,30.25663265419809,1
+S44,osha K5 proto base,57.35,57.35417118425208,1
+S44,osha K5 proto balanced,43.81,43.80540191922508,1
+S44,osha K5 proto H,81.20,81.19634703196348,1
+S44,osha K5 proto Acc,35.10,35.10045662100457,1
+S44,osha K5 proto base_to_new,20.14,20.140522875816995,1
+S44,osha K5 proto new_to_base,46.96,46.95890410958904,1
+S44,osha K5 rank_own new,30.66,30.664031058509856,1
+S44,osha K5 rank_own base,57.35,57.35417118425208,1
+S44,osha K5 rank_own balanced,44.01,44.009101121380965,1
+S44,osha K5 rank_own H,82.17,82.17351598173516,1
+S44,osha K5 rank_own Acc,35.53,35.534246575342465,1
+S44,osha K5 rank_own base_to_new,20.14,20.140522875816995,1
+S44,osha K5 rank_own new_to_base,46.96,46.95890410958904,1
+S44,osha K5 routing_only new,26.32,26.31539545409297,1
+S44,osha K5 routing_only base,58.10,58.09581228771983,1
+S44,osha K5 routing_only balanced,42.21,42.20560387090641,1
+S44,osha K5 routing_only H,81.20,81.19634703196348,1
+S44,osha K5 routing_only Acc,30.32,30.315068493150687,1
+S44,osha K5 routing_only base_to_new,18.13,18.130718954248366,1
+S44,osha K5 routing_only new_to_base,51.99,51.986301369863014,1
+S44,osha K5 full new,26.79,26.79348184620819,1
+S44,osha K5 full base,58.10,58.09581228771983,1
+S44,osha K5 full balanced,42.44,42.44464706696401,1
+S44,osha K5 full H,82.17,82.17351598173516,1
+S44,osha K5 full Acc,30.79,30.78995433789954,1
+S44,osha K5 full base_to_new,18.13,18.130718954248366,1
+S44,osha K5 full new_to_base,51.99,51.986301369863014,1
+S44,osha K10 proto new,34.19,34.19048927468621,1
+S44,osha K10 proto base,57.33,57.33106053164445,1
+S44,osha K10 proto balanced,45.76,45.76077490316533,1
+S44,osha K10 proto H,85.78,85.78082191780823,1
+S44,osha K10 proto Acc,39.21,39.205479452054796,1
+S44,osha K10 proto base_to_new,20.24,20.235294117647058,1
+S44,osha K10 proto new_to_base,45.00,45.0,1
+S44,osha K10 rank_own new,34.36,34.355233217625944,1
+S44,osha K10 rank_own base,57.33,57.33106053164445,1
+S44,osha K10 rank_own balanced,45.84,45.843146874635195,1
+S44,osha K10 rank_own H,86.11,86.10958904109589,1
+S44,osha K10 rank_own Acc,39.40,39.397260273972606,1
+S44,osha K10 rank_own base_to_new,20.24,20.235294117647058,1
+S44,osha K10 rank_own new_to_base,45.00,45.0,1
+S44,osha K10 routing_only new,31.24,31.238489479667912,1
+S44,osha K10 routing_only base,58.00,57.99867400713102,1
+S44,osha K10 routing_only balanced,44.62,44.618581743399474,1
+S44,osha K10 routing_only H,85.78,85.78082191780823,1
+S44,osha K10 routing_only Acc,35.27,35.27397260273973,1
+S44,osha K10 routing_only base_to_new,18.17,18.17156862745098,1
+S44,osha K10 routing_only new_to_base,49.59,49.58904109589041,1
+S44,osha K10 full new,31.49,31.490358384218762,1
+S44,osha K10 full base,58.00,57.99867400713102,1
+S44,osha K10 full balanced,44.74,44.7445161956749,1
+S44,osha K10 full H,86.11,86.10958904109589,1
+S44,osha K10 full Acc,35.49,35.49315068493151,1
+S44,osha K10 full base_to_new,18.17,18.17156862745098,1
+S44,osha K10 full new_to_base,49.59,49.58904109589041,1
+S44,cap K5 proto new,41.79,41.787842967312244,1
+S44,cap K5 proto base,57.72,57.72185683869257,1
+S44,cap K5 proto balanced,49.75,49.7548499030024,1
+S44,cap K5 proto H,84.23,84.22619047619047,1
+S44,cap K5 proto Acc,45.34,45.33928571428571,1
+S44,cap K5 proto base_to_new,21.67,21.666666666666668,1
+S44,cap K5 proto new_to_base,38.26,38.25595238095239,1
+S44,cap K5 rank_own new,41.84,41.84262109627992,1
+S44,cap K5 rank_own base,57.72,57.72185683869257,1
+S44,cap K5 rank_own balanced,49.78,49.78223896748624,1
+S44,cap K5 rank_own H,84.43,84.42857142857142,1
+S44,cap K5 rank_own Acc,45.43,45.42857142857143,1
+S44,cap K5 rank_own base_to_new,21.67,21.666666666666668,1
+S44,cap K5 rank_own new_to_base,38.26,38.25595238095239,1
+S44,cap K5 routing_only new,36.70,36.69680776018097,1
+S44,cap K5 routing_only base,56.98,56.97904462789084,1
+S44,cap K5 routing_only balanced,46.84,46.83792619403591,1
+S44,cap K5 routing_only H,84.23,84.22619047619047,1
+S44,cap K5 routing_only Acc,39.27,39.273809523809526,1
+S44,cap K5 routing_only base_to_new,21.76,21.760233918128655,1
+S44,cap K5 routing_only new_to_base,45.11,45.10714285714286,1
+S44,cap K5 full new,36.80,36.80134817623911,1
+S44,cap K5 full base,56.98,56.97904462789084,1
+S44,cap K5 full balanced,46.89,46.89019640206497,1
+S44,cap K5 full H,84.43,84.42857142857142,1
+S44,cap K5 full Acc,39.39,39.386904761904766,1
+S44,cap K5 full base_to_new,21.76,21.760233918128655,1
+S44,cap K5 full new_to_base,45.11,45.10714285714286,1
+S44,cap K10 proto new,45.55,45.55161792297691,1
+S44,cap K10 proto base,58.99,58.9854120639317,1
+S44,cap K10 proto balanced,52.27,52.2685149934543,1
+S44,cap K10 proto H,87.93,87.92857142857143,1
+S44,cap K10 proto Acc,47.77,47.767857142857146,1
+S44,cap K10 proto base_to_new,19.10,19.096491228070175,1
+S44,cap K10 proto new_to_base,38.88,38.875,1
+S44,cap K10 rank_own new,45.50,45.50014488640986,1
+S44,cap K10 rank_own base,58.99,58.9854120639317,1
+S44,cap K10 rank_own balanced,52.24,52.24277847517078,1
+S44,cap K10 rank_own H,87.68,87.67857142857143,1
+S44,cap K10 rank_own Acc,47.73,47.732142857142854,1
+S44,cap K10 rank_own base_to_new,19.10,19.096491228070175,1
+S44,cap K10 rank_own new_to_base,38.88,38.875,1
+S44,cap K10 routing_only new,42.58,42.57787517911183,1
+S44,cap K10 routing_only base,57.75,57.745711361779875,1
+S44,cap K10 routing_only balanced,50.16,50.161793270445855,1
+S44,cap K10 routing_only H,87.93,87.92857142857143,1
+S44,cap K10 routing_only Acc,44.84,44.839285714285715,1
+S44,cap K10 routing_only base_to_new,20.42,20.42105263157895,1
+S44,cap K10 routing_only new_to_base,41.59,41.589285714285715,1
+S44,cap K10 full new,42.49,42.49358487797647,1
+S44,cap K10 full base,57.75,57.745711361779875,1
+S44,cap K10 full balanced,50.12,50.11964811987817,1
+S44,cap K10 full H,87.68,87.67857142857143,1
+S44,cap K10 full Acc,44.75,44.75,1
+S44,cap K10 full base_to_new,20.42,20.42105263157895,1
+S44,cap K10 full new_to_base,41.59,41.589285714285715,1
+5,arxiv proto Acc,27.21,27.209302325581397,1
+5,arxiv proto new_sib,16.31,16.312292358803987,1
+5,arxiv proto new_other,8.59,8.59468438538206,1
+5,arxiv proto old_sib,26.70,26.697674418604652,1
+5,arxiv proto old_other,21.19,21.186046511627907,1
+5,arxiv proto new_reached,43.52,43.52159468438538,1
+5,arxiv rank_own Acc,27.74,27.740863787375417,1
+5,arxiv rank_own new_sib,15.78,15.780730897009969,1
+5,arxiv rank_own new_other,8.59,8.59468438538206,1
+5,arxiv rank_own old_sib,26.70,26.697674418604652,1
+5,arxiv rank_own old_other,21.19,21.186046511627907,1
+5,arxiv rank_own new_reached,43.52,43.52159468438538,1
+5,arxiv full Acc,18.28,18.27906976744186,1
+5,arxiv full new_sib,12.56,12.564784053156146,1
+5,arxiv full new_other,9.24,9.23920265780731,1
+5,arxiv full old_sib,36.34,36.33554817275748,1
+5,arxiv full old_other,23.58,23.58139534883721,1
+5,arxiv full new_reached,30.84,30.84385382059801,1
+5,nhtsa proto Acc,30.05,30.04761904761905,1
+5,nhtsa proto new_sib,14.16,14.157509157509157,1
+5,nhtsa proto new_other,11.59,11.593406593406593,1
+5,nhtsa proto old_sib,17.58,17.58241758241758,1
+5,nhtsa proto old_other,26.62,26.619047619047617,1
+5,nhtsa proto new_reached,44.21,44.20512820512821,1
+5,nhtsa rank_own Acc,30.39,30.39194139194139,1
+5,nhtsa rank_own new_sib,13.81,13.813186813186812,1
+5,nhtsa rank_own new_other,11.59,11.593406593406593,1
+5,nhtsa rank_own old_sib,17.58,17.58241758241758,1
+5,nhtsa rank_own old_other,26.62,26.619047619047617,1
+5,nhtsa rank_own new_reached,44.21,44.20512820512821,1
+5,nhtsa full Acc,19.02,19.021978021978022,1
+5,nhtsa full new_sib,10.43,10.432234432234432,1
+5,nhtsa full new_other,9.84,9.835164835164836,1
+5,nhtsa full old_sib,27.43,27.43223443223443,1
+5,nhtsa full old_other,33.28,33.278388278388285,1
+5,nhtsa full new_reached,29.45,29.454212454212456,1
+5,osha proto Acc,22.57,22.571428571428573,1
+5,osha proto new_sib,9.25,9.250489236790607,1
+5,osha proto new_other,19.45,19.452054794520546,1
+5,osha proto old_sib,9.16,9.160469667318983,1
+5,osha proto old_other,39.57,39.56555772994129,1
+5,osha proto new_reached,31.82,31.821917808219176,1
+5,osha rank_own Acc,23.10,23.095890410958905,1
+5,osha rank_own new_sib,8.73,8.726027397260273,1
+5,osha rank_own new_other,19.45,19.452054794520546,1
+5,osha rank_own old_sib,9.16,9.160469667318983,1
+5,osha rank_own old_other,39.57,39.56555772994129,1
+5,osha rank_own new_reached,31.82,31.821917808219176,1
+5,osha full Acc,16.28,16.27984344422701,1
+5,osha full new_sib,7.52,7.524461839530332,1
+5,osha full new_other,19.14,19.14481409001957,1
+5,osha full old_sib,12.77,12.771037181996087,1
+5,osha full old_other,44.28,44.279843444227005,1
+5,osha full new_reached,23.80,23.804305283757337,1
+5,cap proto Acc,29.13,29.130102040816325,1
+5,cap proto new_sib,9.52,9.51530612244898,1
+5,cap proto new_other,15.51,15.507653061224488,1
+5,cap proto old_sib,16.04,16.035714285714285,1
+5,cap proto old_other,29.81,29.81122448979592,1
+5,cap proto new_reached,38.65,38.64540816326531,1
+5,cap rank_own Acc,29.21,29.211734693877553,1
+5,cap rank_own new_sib,9.43,9.433673469387756,1
+5,cap rank_own new_other,15.51,15.507653061224488,1
+5,cap rank_own old_sib,16.04,16.035714285714285,1
+5,cap rank_own old_other,29.81,29.81122448979592,1
+5,cap rank_own new_reached,38.65,38.64540816326531,1
+5,cap full Acc,21.09,21.089285714285715,1
+5,cap full new_sib,8.00,7.997448979591836,1
+5,cap full new_other,14.86,14.857142857142858,1
+5,cap full old_sib,20.77,20.77295918367347,1
+5,cap full old_other,35.28,35.28316326530612,1
+5,cap full new_reached,29.09,29.086734693877553,1
+6,arxiv K1 prototype,22.44,22.442037600765065,1
+6,arxiv K1 rank,23.24,23.236296378323015,1
+6,arxiv K1 repair,38.42,38.420954440691,1
+6,arxiv K1 ceiling,49.29,49.288608753937375,1
+6,arxiv K1 repair share,+5.0,4.970667195497034,1
+6,arxiv K1 ceiling share,+3.0,2.958511062833052,1
+6,arxiv K5 prototype,33.09,33.08588022719932,1
+6,arxiv K5 rank,33.42,33.42307307900087,1
+6,arxiv K5 repair,43.05,43.050257714614595,1
+6,arxiv K5 ceiling,55.49,55.4941391179207,1
+6,arxiv K5 repair share,+3.4,3.3839831161296186,1
+6,arxiv K5 ceiling share,+1.5,1.5047704216822286,1
+6,nhtsa K1 prototype,24.70,24.698668650247605,1
+6,nhtsa K1 rank,25.15,25.14957605097484,1
+6,nhtsa K1 repair,37.51,37.50997903431198,1
+6,nhtsa K1 ceiling,46.13,46.12918243348278,1
+6,nhtsa K1 repair share,+3.5,3.5196040624236704,1
+6,nhtsa K1 ceiling share,+2.1,2.1040438194252467,1
+6,nhtsa K5 prototype,36.90,36.90359328311724,1
+6,nhtsa K5 rank,36.82,36.81842438024983,1
+6,nhtsa K5 repair,44.76,44.76127741844544,1
+6,nhtsa K5 ceiling,53.76,53.75797058845408,1
+6,nhtsa K5 repair share,-1.1,-1.0838931853278346,1
+6,nhtsa K5 ceiling share,-0.5,-0.5053221565203747,1
+6,osha K1 prototype,18.89,18.89468127730575,1
+6,osha K1 rank,19.54,19.544734575019437,1
+6,osha K1 repair,28.08,28.077819707577113,1
+6,osha K1 ceiling,37.37,37.37443032867667,1
+6,osha K1 repair share,+7.1,7.078770538521406,1
+6,osha K1 ceiling share,+3.5,3.5176521927145017,1
+6,osha K5 prototype,30.26,30.25663265419809,1
+6,osha K5 rank,30.66,30.664031058509856,1
+6,osha K5 repair,35.40,35.4001101232548,1
+6,osha K5 ceiling,45.04,45.044265681121004,1
+6,osha K5 repair share,+7.9,7.920680254996469,1
+6,osha K5 ceiling share,+2.8,2.7549940113474696,1
+6,osha K10 prototype,34.19,34.19048927468621,1
+6,osha K10 rank,34.36,34.355233217625944,1
+6,osha K10 repair,38.15,38.14853645761986,1
+6,osha K10 ceiling,47.96,47.95958286286749,1
+6,osha K10 repair share,+4.2,4.162253134578109,1
+6,osha K10 ceiling share,+1.2,1.1964763104024851,1
+6,cap K1 prototype,27.07,27.071387163091543,1
+6,cap K1 rank,27.29,27.294944348877422,1
+6,cap K1 repair,37.06,37.062256428082335,1
+6,cap K1 ceiling,44.63,44.63232672489927,1
+6,cap K1 repair share,+2.2,2.237614964788399,1
+6,cap K1 ceiling share,+1.3,1.273036587814927,1
+6,cap K5 prototype,41.79,41.787842967312244,1
+6,cap K5 rank,41.84,41.84262109627992,1
+6,cap K5 repair,47.40,47.400758281656366,1
+6,cap K5 ceiling,55.16,55.159749275163314,1
+6,cap K5 repair share,+1.0,0.9759300808919692,1
+6,cap K5 ceiling share,+0.4,0.40965085834855375,1
+6,cap K10 prototype,45.55,45.55161792297691,1
+6,cap K10 rank,45.50,45.50014488640986,1
+6,cap K10 repair,49.96,49.959102076552035,1
+6,cap K10 ceiling,56.54,56.5398869908985,1
+6,cap K10 repair share,-1.2,-1.16785528372901,1
+6,cap K10 ceiling share,-0.5,-0.4684362591494308,1
+7,arxiv rank_own,+0.79,0.7942587775579468,1
+7,nhtsa rank_own,+0.45,0.4509074007272382,1
+7,osha rank_own,+0.65,0.6500532977136849,1
+7,cap rank_own,+0.22,0.2235571857858794,1
+7,arxiv rank_shuffled,-0.03,-0.026391020301593217,1
+7,nhtsa rank_shuffled,-0.01,-0.011261521896575744,1
+7,osha rank_shuffled,+0.06,0.05532076747661137,1
+7,cap rank_shuffled,-0.07,-0.06753314679336456,1
+7,arxiv rank_wrong,-0.01,-0.005521825423411286,1
+7,nhtsa rank_wrong,-0.04,-0.03578625110104241,1
+7,osha rank_wrong,-0.06,-0.058888849552297985,1
+7,cap rank_wrong,-0.07,-0.07079771703846945,1
+7,arxiv rank_random,+0.12,0.11665237401613097,1
+7,nhtsa rank_random,-0.04,-0.03805314309159158,1
+7,osha rank_random,-0.04,-0.03920085402057225,1
+7,cap rank_random,-0.07,-0.07302645748376335,1
+7,arxiv rank_global,-0.06,-0.061692431377697685,1
+7,nhtsa rank_global,-0.20,-0.2024665965365436,1
+7,osha rank_global,+0.18,0.18374930618741275,1
+7,cap rank_global,-0.02,-0.021066362195285394,1
+7,arxiv rank_siblings,+0.13,0.12552997316844597,1
+7,nhtsa rank_siblings,+0.03,0.033376671629889644,1
+7,osha rank_siblings,+0.13,0.13455758906707657,1
+7,cap rank_siblings,+0.08,0.0793414922255117,1
+7,arxiv rank_near_group,+0.75,0.7485237142378416,1
+7,nhtsa rank_near_group,+0.38,0.37834711652309566,1
+7,osha rank_near_group,+0.61,0.6108888191194645,1
+7,cap rank_near_group,+0.22,0.22142496250616048,1
+7,arxiv rank_near_leaf,-0.72,-0.7243933919493258,1
+7,nhtsa rank_near_leaf,-1.71,-1.7124746456043929,1
+7,osha rank_near_leaf,-0.60,-0.5976285528254799,1
+7,cap rank_near_leaf,-1.12,-1.1212556642064697,1
+7,arxiv rank_own wins,5,5.0,1
+7,nhtsa rank_own wins,5,5.0,1
+7,osha rank_own wins,5,5.0,1
+7,cap rank_own wins,3,3.0,1
+7,arxiv rank_shuffled wins,2,2.0,1
+7,nhtsa rank_shuffled wins,2,2.0,1
+7,osha rank_shuffled wins,3,3.0,1
+7,cap rank_shuffled wins,0,0.0,1
+7,arxiv rank_wrong wins,2,2.0,1
+7,nhtsa rank_wrong wins,2,2.0,1
+7,osha rank_wrong wins,1,1.0,1
+7,cap rank_wrong wins,1,1.0,1
+7,arxiv rank_random wins,5,5.0,1
+7,nhtsa rank_random wins,1,1.0,1
+7,osha rank_random wins,1,1.0,1
+7,cap rank_random wins,0,0.0,1
+7,arxiv rank_global wins,2,2.0,1
+7,nhtsa rank_global wins,1,1.0,1
+7,osha rank_global wins,4,4.0,1
+7,cap rank_global wins,1,1.0,1
+7,arxiv rank_siblings wins,3,3.0,1
+7,nhtsa rank_siblings wins,4,4.0,1
+7,osha rank_siblings wins,5,5.0,1
+7,cap rank_siblings wins,4,4.0,1
+7,arxiv rank_near_group wins,5,5.0,1
+7,nhtsa rank_near_group wins,5,5.0,1
+7,osha rank_near_group wins,5,5.0,1
+7,cap rank_near_group wins,4,4.0,1
+7,arxiv rank_near_leaf wins,0,0.0,1
+7,nhtsa rank_near_leaf wins,0,0.0,1
+7,osha rank_near_leaf wins,0,0.0,1
+7,cap rank_near_leaf wins,0,0.0,1
+8,arxiv proto,24.75,24.752809347376903,1
+8,arxiv proto step,+0.39,0.38605631728658024,1
+8,nhtsa proto,22.19,22.19001298588097,1
+8,nhtsa proto step,+0.28,0.27677699234548214,1
+8,osha proto,21.84,21.841143764608436,1
+8,osha proto step,+0.17,0.16552610789823063,1
+8,cap proto,26.97,26.969578697943653,1
+8,cap proto step,+0.18,0.17753437721300216,1
+8,arxiv full,22.15,22.147205529995944,1
+8,nhtsa full,22.55,22.54853500662705,1
+8,osha full,19.72,19.720148501427524,1
+8,cap full,27.59,27.58777978763407,1
+8,arxiv teen_0.5,24.76,24.756147180373958,1
+8,arxiv teen_0.5 step,+0.51,0.5078727990888687,1
+8,nhtsa teen_0.5,24.30,24.299857023440154,1
+8,nhtsa teen_0.5 step,+0.20,0.19588671405581834,1
+8,osha teen_0.5,22.31,22.314031467011638,1
+8,osha teen_0.5 step,+0.13,0.13414568359163823,1
+8,cap teen_0.5,27.78,27.778071952487114,1
+8,cap teen_0.5 step,+0.36,0.3626420514925918,1
+8,arxiv teen_chosen,25.39,25.389689614168795,1
+8,arxiv teen_chosen step,+0.22,0.2211429635521661,1
+8,nhtsa teen_chosen,23.67,23.666996100286145,1
+8,nhtsa teen_chosen step,+0.21,0.214751360990995,1
+8,osha teen_chosen,22.51,22.51450444473023,1
+8,osha teen_chosen step,+0.19,0.19268880487371476,1
+8,cap teen_chosen,27.91,27.910330393581614,1
+8,cap teen_chosen step,+0.05,0.046423360694549845,1
+8,arxiv proto wins,5,5.0,1
+8,nhtsa proto wins,4,4.0,1
+8,osha proto wins,5,5.0,1
+8,cap proto wins,4,4.0,1
+8,arxiv teen_0.5 wins,5,5.0,1
+8,nhtsa teen_0.5 wins,4,4.0,1
+8,osha teen_0.5 wins,4,4.0,1
+8,cap teen_0.5 wins,5,5.0,1
+8,arxiv teen_chosen wins,5,5.0,1
+8,nhtsa teen_chosen wins,5,5.0,1
+8,osha teen_chosen wins,4,4.0,1
+8,cap teen_chosen wins,4,4.0,1
+S43,arxiv minilm local proto,22.18,22.17519837668858,1
+S43,arxiv minilm local rank_own,22.78,22.781937331028285,1
+S43,arxiv minilm local routing_only,12.80,12.795928831425135,1
+S43,arxiv minilm local full,13.57,13.571121741062205,1
+S43,arxiv minilm global proto,23.10,23.0993711767541,1
+S43,arxiv minilm global rank_own,23.77,23.774938679032317,1
+S43,arxiv minilm global routing_only,14.28,14.276599280639031,1
+S43,arxiv minilm global full,15.23,15.233808137042924,1
+S43,arxiv bge local proto,20.59,20.587430536637992,1
+S43,arxiv bge local rank_own,21.30,21.297563605031915,1
+S43,arxiv bge local routing_only,12.93,12.934151623049702,1
+S43,arxiv bge local full,13.78,13.778789502320702,1
+S43,arxiv bge global proto,23.91,23.906150312979584,1
+S43,arxiv bge global rank_own,25.09,25.09074589819954,1
+S43,arxiv bge global routing_only,18.13,18.13090524804337,1
+S43,arxiv bge global full,19.42,19.42367352390969,1
+S43,nhtsa minilm local proto,23.32,23.321106655373576,1
+S43,nhtsa minilm local rank_own,23.65,23.650023293732556,1
+S43,nhtsa minilm local routing_only,16.25,16.248358598486085,1
+S43,nhtsa minilm local full,16.66,16.656493468540553,1
+S43,nhtsa minilm global proto,27.52,27.517367616506856,1
+S43,nhtsa minilm global rank_own,27.76,27.759949918062155,1
+S43,nhtsa minilm global routing_only,15.02,15.016468080551885,1
+S43,nhtsa minilm global full,15.50,15.501770778367245,1
+S43,nhtsa bge local proto,22.03,22.0257142619122,1
+S43,nhtsa bge local rank_own,22.75,22.75010383901646,1
+S43,nhtsa bge local routing_only,16.60,16.603387579212544,1
+S43,nhtsa bge local full,17.51,17.513051959083178,1
+S43,nhtsa bge global proto,25.93,25.93048606719778,1
+S43,nhtsa bge global rank_own,26.44,26.438227153088192,1
+S43,nhtsa bge global routing_only,19.64,19.635069063672525,1
+S43,nhtsa bge global full,20.46,20.458966365331232,1
+S43,osha minilm local proto,14.03,14.025611817933573,1
+S43,osha minilm local rank_own,14.60,14.595014070583796,1
+S43,osha minilm local routing_only,10.06,10.06173413968086,1
+S43,osha minilm local full,10.65,10.653055318077778,1
+S43,osha minilm global proto,20.26,20.259763073758833,1
+S43,osha minilm global rank_own,20.85,20.850341867839614,1
+S43,osha minilm global routing_only,14.43,14.427253560350664,1
+S43,osha minilm global full,15.20,15.201648460171398,1
+S43,osha bge local proto,17.49,17.487599925904174,1
+S43,osha bge local rank_own,18.42,18.415824593336055,1
+S43,osha bge local routing_only,13.27,13.267836649851255,1
+S43,osha bge local full,14.23,14.2348831515152,1
+S43,osha bge global proto,23.81,23.805750291626428,1
+S43,osha bge global rank_own,24.32,24.317757768318284,1
+S43,osha bge global routing_only,16.70,16.695608926301865,1
+S43,osha bge global full,17.82,17.820775007081615,1
+S43,cap minilm local proto,24.03,24.03436344936887,1
+S43,cap minilm local rank_own,24.34,24.336169201971853,1
+S43,cap minilm local routing_only,17.91,17.905615760689713,1
+S43,cap minilm local full,18.59,18.586109075577234,1
+S43,cap minilm global proto,30.99,30.98641067596212,1
+S43,cap minilm global rank_own,31.35,31.352181202269346,1
+S43,cap minilm global routing_only,21.94,21.938985486933614,1
+S43,cap minilm global full,22.50,22.499312442522623,1
+S43,cap bge local proto,24.28,24.27633864348463,1
+S43,cap bge local rank_own,24.40,24.402561146459647,1
+S43,cap bge local routing_only,17.63,17.632454638448216,1
+S43,cap bge local full,17.95,17.94972351797542,1
+S43,cap bge global proto,28.99,28.988435883550554,1
+S43,cap bge global rank_own,29.09,29.08886584480884,1
+S43,cap bge global routing_only,22.46,22.461792182335262,1
+S43,cap bge global full,22.77,22.769950895871517,1

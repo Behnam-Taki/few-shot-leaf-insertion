@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lllcll@{}}\toprule
+Prediction & Corpus & Difference & Splits & 95\% limits & Criterion\\\midrule
+\multicolumn{6}{@{}l}{\textit{First test}}\\
+Ranking-only $>$ full prior & arXiv & $+7.73$ & 5/5 & [$+6.64$, $+8.05$] & met\\
+ & NHTSA & $+7.62$ & 5/5 & [$+6.60$, $+8.10$] & met\\
+Ranking-only $>$ prototype & arXiv & $+0.79$ & 5/5 & [$+0.50$, $+1.02$] & met\\
+ & NHTSA & $+0.45$ & 5/5 & [$+0.18$, $+0.71$] & met\\\midrule
+\multicolumn{6}{@{}l}{\textit{Second test}}\\
+H1: own $>$ exchanged parent & OSHA & $+0.59$ & 5/5 & [$+0.41$, $+0.72$] & met\\
+ & CAP & $+0.29$ & 4/5 & [$+0.12$, $+0.46$] & met\\
+H2: own parent $>$ prototype & OSHA & $+0.65$ & 5/5 & [$+0.46$, $+0.79$] & met\\
+ & CAP & $+0.22$ & 3/5 & [$+0.05$, $+0.39$] & not met\\
+H3: TEEN with step $>$ TEEN & OSHA & $+0.19$ & 4/5 & [$+0.07$, $+0.30$] & not read\\
+ & CAP & $+0.05$ & 4/5 & [$-0.09$, $+0.18$] & not read\\\bottomrule
+\end{tabular}

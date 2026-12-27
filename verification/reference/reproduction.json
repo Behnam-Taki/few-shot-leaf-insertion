@@ -1,0 +1,12 @@
+{
+ "rows": 1200,
+ "new": {
+  "within_1e_5": 1200,
+  "max_abs_difference": 4.991718505209519e-07
+ },
+ "base": {
+  "within_1e_5": 1200,
+  "max_abs_difference": 4.986945469909188e-07
+ },
+ "paper_precision_match": true
+}
