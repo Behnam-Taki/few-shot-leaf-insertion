@@ -1,0 +1,6 @@
+results/** -text
+notebooks/** -text
+*.py text eol=lf
+*.md text eol=lf
+locked/** -text
+verification/** -text
