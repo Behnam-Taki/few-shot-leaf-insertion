@@ -1,44 +1,49 @@
 # Few-shot leaf insertion
 
-**Where Should Parent Information Enter Few-Shot Leaf Insertion? Separating Routing from Ranking in Hierarchical Text Classification**  
-Behnam Taki and Morteza Analoui
+**Where Should Parent Information Enter Few-Shot Leaf Insertion? Separating Routing from Ranking in Hierarchical Text Classification**
 
-This research snapshot covers the two main test stages. The study asks whether parent information should affect the choice of a group, the ordering of new siblings in that group, or both. The main comparison holds the parent-informed ranking fixed while varying the routing rule.
+Behnam Taki and Morteza Analoui · Iran University of Science and Technology
 
-## Reproduce the numerical checks offline
+A classifier receives a few labelled examples for a new leaf under a known parent. The parent of a query is hidden. Routing selects a base leaf or a group of new siblings. Ranking chooses a leaf inside the selected group.
 
-Use Python 3.12 in a fresh environment. The pinned packages below are for the offline audit. After installation the check runs on CPU without a network connection, new model training or downloads. Run from the directory containing `verify.py`.
+## Findings
+
+With parent-informed ranking fixed, using the prior for routing reduced one-shot new-leaf macro-F1 by 7.73 points on arXiv, 7.62 on NHTSA, 5.07 on OSHA and 6.84 on CAP in trained linear classifiers. This contrast was prespecified for the first two corpora and diagnostic for the latter two. Class-mean hosts gave mixed results.
+
+In the second test, the correct parent beat an exchanged parent by the H1 criteria. Against prototypes on CAP, the mean advantage was 0.22 points and only three of five splits improved. H2 missed the required four. The joint claim remains unconfirmed, and H3 is descriptive. The simulated-insertion study in Section S7 did not meet its continuation rule.
+
+## Reproduce the checks
+
+Use a fresh Python 3.12 environment. Leave the archives in results and evidence compressed. Run these commands from the repository root. Dependency installation may require internet access. The audit then runs offline on CPU without training a model.
 
 ```sh
 python -m pip install -r requirements.txt
-python -B verify.py
+python -B reproduce.py
 ```
 
-A successful run writes `build/audit.csv` and prints a count of 648 checked values and split counts. A reference CSV is included in [verification/reference](verification/reference/audit.csv). To inspect a single result, filter the CSV by table number and item. The last column records agreement at the precision shown in the paper. Small unrounded differences between systems may occur.
+The full command verifies the evidence archive, replays both tests, checks the exploratory models and S7, verifies 726 individual values and counts and compares 22 regenerated LaTeX table inputs with the manuscript. It builds the three main figures. It also recounts a separate held-out study at six shot counts.
 
-The script checks the identity of the archived notebook payload against the 28 files in the code manifest. It rebuilds the class splits and document roles, pairs 1,200 reference rows, recomputes base and new macro-F1 for 9,660 saved prediction vectors, and recomputes document-level bootstrap intervals. The model-specific parts of Tables 4, 7, 8 and S44 use selected aggregate metrics recorded in the run. See [coverage](docs/COVERAGE.md) for the exact boundary.
+| Inspect | File or folder |
+|---|---|
+| All checked entries | `build/audit_full.csv` |
+| Reference without running code | [audit_full.csv](verification/reference/audit_full.csv) |
+| Main figures and tables | `build/replay/figures/` and `build/replay/tables/` |
+| S7 scores and decision | `build/replay/S7/` |
+| Original protocols and code from all seven study folders | `build/replay/hierarchical-leaf-insertion/` |
+| Logs | `build/replay/logs/` |
+| Crosswalk | [Results map](docs/RESULTS_MAP.md) and [table index](docs/table_index.csv) |
+| Verification limits | [Coverage](docs/COVERAGE.md) and [data sources](docs/DATA.md) |
 
-## Findings and interpretation
+The smaller command `python -B verify.py` checks 648 entries. The full command adds 12 entries for DFSL and CEC plus 66 entries for S24 and S25. The full audit takes precedence over the historical formatting script in the evidence archive. It avoids an intermediate rounding of one Table 3 interval.
 
-With the parent-informed ranking fixed, the one-shot mean loss in new-leaf macro-F1 from using the prior for routing was 7.73 points on arXiv, 7.62 on NHTSA, 5.07 on OSHA and 6.84 on CAP. The first two contrasts were prespecified in the first test. The last two were diagnostic in the second. The cells share data.
+## What is included
 
-In the second test, the own parent beat an exchanged parent by the H1 criteria. Against the prototype, the CAP mean was positive but only three of five splits improved. The joint H1 and H2 claim was therefore unconfirmed. H3 is descriptive only. The audit reports numerical checks for each row separately. The joint rule governs interpretation.
+The [locked](locked) folder contains the two-stage code, plan and CAP amendment. The [notebook](notebooks) contains the same code payload. The final manifest begins with `6b2e12d5`. A checksum identifies content and cannot establish when a result was first viewed.
 
-## Layout and provenance
+The [evidence](evidence) folder contains the seven-study archive as supplied and a separate archive of table fragments and supplementary graphics. The two test stages also appear in [results](results) for compatibility with the smaller audit. Both copies are checked against one another.
 
-- [locked](locked) holds the original two-stage implementation and protocol documents, including the amendment for CAP. Preserve the original bytes. The lock identifies the files, without establishing when they were written.
-- [notebooks](notebooks) holds the corresponding clean Kaggle notebook for the CAP amendment. Its embedded code was matched to the manifest. The notebook is a reconstruction entry point, not an execution transcript.
-- [results](results) contains the original archived predictions, evaluation summaries, document identifiers and digests, class metadata, and run configuration. It excludes raw document narratives and embedding vectors. Document IDs and hashes can be linkable. Check the source terms and institutional rules before public distribution.
-- [verification](verification) contains the independent audit, reference values and table fragments from the revised manuscript. This code was written after the results were known.
-- [docs](docs) records exclusions and the distinction between replay and a full rerun.
+The release replays stored results. S7 omits two inputs needed for retraining. For DFSL and CEC, hard predictions for seed 0 and per-draw scores for all three seeds are available. The supplementary graphics are provided as rendered assets. Review the stated limitations before interpreting or redistributing this material.
 
-## Running the original pipeline
+## Citation and reuse
 
-For an optional synthetic check, run `python locked/selftest.py`. The separate Kaggle notebook describes source preparation, model downloads, stage A diagnostics, the reproduction gate, stage B and export. The notebook uses the original Persian instructions. A full rerun requires the source datasets, model downloads, PyTorch, Transformers and dataset clients. The NHTSA source can change. Keep any new run separate from the archived results.
-
-This snapshot was verified through stored predictions. A full online model rerun was outside the audit. Historical studies and some exploratory controls are still pending integration.
-
-## Reuse
-
-The license in [locked/confirm/lib/LICENSE-v27](locked/confirm/lib/LICENSE-v27) accompanies the original module. No repository-wide license or additional rights to third-party data are granted by this snapshot.
-
+See [CITATION.cff](CITATION.cff). The supplied [MIT license](LICENSE) covers project code. Corpus and model terms remain separate. Public identifiers and document digests can be linkable.

@@ -1,0 +1,25 @@
+{
+  "1_confirmatory_test": {
+    "digest": "af1edc4c53ea4141e5a77185d0c83e1cd0181631ab473b5791d8d80f3c13411a",
+    "verified": 15,
+    "excluded": []
+  },
+  "6_exploratory_followup": {
+    "digest": "519faca74cc7f36f90775ad6e4e716f15a40f384ae562d57c59f52fcdf815322",
+    "verified": 23,
+    "excluded": []
+  },
+  "7_second_test": {
+    "digest": "6b2e12d5b315c76d189a1d891af5728755b9c0ee292027a3232eb679a5a8de19",
+    "verified": 28,
+    "excluded": []
+  },
+  "simulated_insertion": {
+    "digest": "6fe6179fd73b48a206e822370dc3561aabb3b1c166cdffd75a8fc483e7a21155",
+    "verified": 15,
+    "excluded": [
+      "data/reference.npz",
+      "data/universe.json.gz"
+    ]
+  }
+}

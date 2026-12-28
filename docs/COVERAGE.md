@@ -1,6 +1,10 @@
-# Verification coverage
+# Scope of verification
 
-The input is `results/HTC_Final_Results.zip`. Paths below beginning with A or B are inside that archive. Stage A is the replay of arXiv and NHTSA. Stage B contains OSHA and CAP. The snapshots in `verification/tables/` give the printed precision.
+Printed quantities, interval endpoints and split counts are counted individually. Their count is a measure of audit coverage. It has no interpretation as a sample size.
+
+## Core audit
+
+The input to verify.py is results/HTC_Final_Results.zip. Stage A replays arXiv and NHTSA. Stage B covers OSHA and CAP. The core audit verifies 9,660 stored prediction vectors, 1,200 reference rows and 1,555,400 paired group decisions. The latter includes multiple uses of the same documents. Some metrics such as conditional accuracy H come from stored per-draw summaries.
 
 | Table | Count | Source and check |
 |---|---:|---|
@@ -14,14 +18,24 @@ The input is `results/HTC_Final_Results.zip`. Paths below beginning with A or B 
 | S43 | 64 | Aggregate one-shot new macro-F1 by encoder and host. |
 | S44 | 168 | Repeat the Table 4 check at five shots and, for stage B, ten shots. |
 
-The numeric check covers 648 entries. It does not certify the remaining supplementary tables, every plotted value, the exploratory DFSL and CEC implementations, the separate simulated-insertion run, or the chronology of previous experiments. These require the separate study packages.
+## Extended audit
 
-## Code and source map
+The full script checks the 1,738 checksums in the seven-study archive, plus the code manifests for studies 1, 6, 7 and S7. The seventh kit matches the original two-stage package, including all 28 locked files. The two reference protocol files in the original results ZIP reside in the seventh kit. The code for S7 has a separate lock with prefix 6fe6179f.
 
-1. `verify.py` compares the notebook payload, the lock, and the stored run, then imports `locked/confirm/roles.py` and `locked/checks_final.py` to check document roles and the 1,200 stage A pairings.
-2. `verification/check_tables.py` reads `A/cells/` and `B/cells/`. Each NPZ contains the query indices, labels, parent map and saved hard predictions. JSON stores extra per-draw results. The script computes the two oracle scores and checks that the two paired routing rules preserve the intended groups. It reports matched entries and disagreements, failing on mismatches.
-3. `A/tables/` and `B/tables/` contain the original run summaries. The historical internal H1 code in the generic A bootstrap export is the exchanged-parent contrast. The primary comparison for the **first test** in Table 3 is ranking-only versus full prior. It is reconstructed directly from the stored predictions.
-4. The original source for building the corpora is in `locked/corpora_new.py` and `locked/confirm/prep.py`. For the encoder revisions see `locked/confirm/config.py`. For calibration and routing see `locked/cells.py`, `locked/common.py` and `locked/parts.py`.
+| Table | Extra entries | Verification |
+|---|---:|---|
+| 8 | 12 | DFSL and CEC, two corpora. Check the mean one-shot new F1, the change from reranking and the count of positive splits. |
+| S24 | 36 | Six encoder conditions by two corpora and three metrics. |
+| S25 | 30 | Five controls by two corpora and three statistics. Verify each paired difference and both limits of its descriptive t interval over five overlapping splits. |
 
-Keep the locked files unchanged. Place new controls, editorial corrections, and figures outside that directory. The release should add a separate record of provenance for any further studies that are integrated.
+For DFSL and CEC, 1,680 calibrated one-shot per-draw score records cover two methods, two corpora, two encoders, five splits, three seeds, seven draws and two ranking conditions. The original follow-up script also checks the calibrated hard predictions for seed 0. The release only contains summary scores for seeds 1 and 2.
 
+For S7 the 160 saved states comprise 150 trained states and ten frozen controls. Each state covers two hosts and seven draws, for 2,240 scored rows. Trained variants use 128 steps of 12 documents and seeds 1414, 2718 and 5772. The frozen baseline was evaluated once per split and host. This is separate from the smaller branch study in S6. The procedure checks the 15 distributed entries of the 17-entry S7 lock. The two excluded inputs are identified in [locks.json](../verification/reference/locks.json).
+
+## Table generation
+
+The first-test primary contrast compares ranking-only with full prior. The generic H1 field of the later Stage A bootstrap export refers to the exchanged-parent comparison. We recompute the first-test contrast directly from the saved predictions. Intervals for the first test were calculated post hoc and did not determine its decision.
+
+The archived post-hoc script rounded the NHTSA lower endpoint for ranking-only versus prototype to 0.175, which its table exporter displayed as 0.17. The full command passes the unrounded endpoint of approximately 0.175192 into the exporter. It yields 0.18. Protocols, models, historical files and decisions remain unchanged. The full audit regenerates the follow-up table before combining its results with the second study for Table 8.
+
+The 22 TeX inputs checked against the article are listed in [table_inputs.json](../verification/reference/table_inputs.json). Supplementary figures are retained as five original image files. The audit does not independently regenerate every older study, every point of these graphics, the trained models or a record of when the data were first seen.

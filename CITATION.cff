@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Where should parent information enter few-shot leaf insertion? Code and stored results"
+type: software
+license: MIT
+authors:
+  - family-names: Taki
+    given-names: Behnam
+    affiliation: "Iran University of Science and Technology"
+  - family-names: Analoui
+    given-names: Morteza
+    affiliation: "Iran University of Science and Technology"
+repository-code: "https://github.com/Behnam-Taki/few-shot-leaf-insertion"

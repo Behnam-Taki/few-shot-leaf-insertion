@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{O*NET} & \multicolumn{3}{c}{CFPB}\\\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Encoder training & New & Base & Balanced & New & Base & Balanced\\\midrule
+None (frozen) & 15.19 & 33.37 & 24.28 & 15.52 & 18.62 & 17.07\\
+Supervised & 19.39 & 36.30 & 27.84 & 16.22 & 20.65 & 18.44\\
+Symmetric episodes & 20.36 & 35.50 & 27.93 & 16.35 & 19.98 & 18.16\\
+Insertion, separate softmaxes & 18.70 & 36.92 & 27.81 & 15.66 & 21.63 & 18.64\\
+Insertion, joint (main) & 19.62 & 35.88 & 27.75 & 16.02 & 21.59 & 18.80\\
+Insertion, joint, no hierarchy & 19.97 & 36.70 & 28.34 & 16.57 & 20.08 & 18.33\\\bottomrule
+\end{tabular}
